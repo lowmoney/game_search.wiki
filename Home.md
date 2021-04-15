@@ -5,7 +5,7 @@ This only covers the Game.py file
 <br>
 
 ## The Game Class
-```python
+```
 A class that represents scrapped data for a searched game
 
 Attributes
@@ -57,7 +57,7 @@ less_than_price(price:int) - > [dict]
 
 ## Methods
 ### search
-```python
+```
 Given the game name, returns a tuple of (True, Game) if search was successful
 returns (False, Game) if search was not successful
         
@@ -67,17 +67,17 @@ Parameters
         the name of the game to search
 ```
 ### list_shops
-```python
+```
 returns an array of dict objects of the shop, price, and link to the shop where the game is sold
 ```
 
 ### link_to_lowest_price
-```python
+```
 returns the link of the game with the lowest price
 ```
 
 ### store
-```python
+```
 returns a dict of the shop, price, and link if the store sells the game or None if the shop does not sell the game
 
 Parameters
@@ -92,7 +92,7 @@ Warning
 ```
 
 ### less_than_price
-```python
+```
 returns a list of dict objects where price is <= game_price, empty list if none found
 
 Parameters
