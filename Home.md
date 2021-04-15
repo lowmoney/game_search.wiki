@@ -55,7 +55,7 @@ less_than_price(price:int) - > [dict]
 
 <br>
 
-##Atributes
+## Atributes
 ```
 name : str
     the name of the game after a search has completed
