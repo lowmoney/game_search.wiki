@@ -55,6 +55,36 @@ less_than_price(price:int) - > [dict]
 
 <br>
 
+##Atributes
+```
+name : str
+    the name of the game after a search has completed
+shop : str
+    the shop: steam, epic game store, etc. that sells the game for the cheapest price after a search has completed
+shops : [str]
+    the shops: steam, epic game store, etc. that sells the game after a search has completed
+price : str
+    the price of the game from the shop with the lowest price after a search has completed
+prices : [str]
+    the prices that all the shops that sell the game have after a search has completed
+link : str
+    the TinyUrl link to the shop that has the game for the lowest price after a search has completed
+links : [str]
+    the TinyUrl links to the shops that have the game for the lowest price after a search has completed
+found : bool
+    if the game was found then True, if not found or Error then False
+keyshops_shops : [str]
+    the key shops: G2A, CDKeys, etc. that sells the game after a search has completed
+keyshops_prices : [str]
+    the prices of the game in the key shops
+keyshops_links : [str]
+    the links of the game in the key shops
+keyshops_found : bool
+    if keyshops sell the game then True, if not found or Error then False
+```
+
+<br>
+
 ## Methods
 ### search
 ```
